@@ -606,8 +606,8 @@ function getVargaName(id) {
 
 
 // Google test banner (Will display a real test ad wrapper safely)
-const BANNER_AD_UNIT = "ca-app-pub-3940256099942544/6300978111";
-// const BANNER_AD_UNIT = 'ca-app-pub-9486682411927734/8982271399';
+// const BANNER_AD_UNIT = "ca-app-pub-3940256099942544/6300978111"; //test
+const BANNER_AD_UNIT = 'ca-app-pub-9486682411927734/8982271399'; // prod
 
 let interstitialLoaded = false;
 
@@ -1049,7 +1049,13 @@ const toolContent = {
   'varga-meanings': `<ul class="info-list"><li><span class="info-title"><i class="fas fa-coins text-green"></i> Dhana (Wealth)</span> ${t('dhanaMeaning')}</li><li><span class="info-title"><i class="fas fa-credit-card text-red"></i> Runa (Debt)</span> ${t('runaMeaning')}</li><li><span class="info-title"><i class="fas fa-chart-line text-green"></i> Aaya (Gain)</span> ${t('aayaMeaning')}</li><li><span class="info-title"><i class="fas fa-calendar-day"></i> Vaara (Day)</span> ${t('vaaraMeaning')}</li><li><span class="info-title"><i class="fas fa-heartbeat text-green"></i> Aayu (Lifespan)</span> ${t('aayuMeaning')}</li><li><span class="info-title"><i class="fas fa-star"></i> Nakshatra (Star)</span> ${t('nakshatraMeaning')}</li><li><span class="info-title"><i class="fas fa-fire"></i> Tatwa (Element)</span> ${t('tatwaMeaning')}</li></ul>`,
   'plot-shapes': `<ul class="info-list"><li><span class="info-title"><i class="far fa-square"></i> Square Plot</span> Highly auspicious for all purposes.</li><li><span class="info-title"><i class="far fa-object-group"></i> Rectangular</span> Auspicious if breadth:length ~1:1.5 or 1:2.</li><li><span class="info-title" style="color:var(--accent-green);"><i class="fas fa-cow"></i> Gaumukhi (Cow Face)</span> Narrow front, wide back. Excellent for residential.</li><li><span class="info-title" style="color:var(--accent-gold);"><i class="fas fa-paw"></i> Shermukhi (Lion Face)</span> Wide front, narrow back. Excellent for commercial.</li></ul>`,
   'compass': `<div style="text-align:center;padding:16px 0 8px;"><i class="far fa-compass fa-5x" style="color:var(--primary);margin-bottom:16px;display:block;"></i><p style="font-weight:600;font-size:0.95rem;color:var(--text-primary);">Place your device flat on the floor.</p><p style="font-size:0.8rem;color:var(--text-secondary);margin-top:6px;">Point the top of your phone toward North.</p><div style="margin-top:16px;background:var(--input-bg);border-radius:8px;padding:10px;font-size:0.75rem;color:var(--text-secondary);"><i class="fas fa-mobile-alt"></i> Use your device's built-in compass app.</div></div>`,
-  'about': `<ul class="info-list"><li><span class="info-title"><i class="fas fa-crown" style="color:var(--accent-gold);"></i> Ayadi Calculator Pro</span> Version 2.0 · Mobile-first Vastu tool.</li><li><span class="info-title"><i class="fas fa-calculator"></i> Core Logic</span> Ayadi Varga calculations based on plot area.</li><li><span class="info-title"><i class="fas fa-mobile-alt"></i> Mobile Optimized</span> Designed for Android & iOS with safe-area support.</li><li><span class="info-title"><i class="fas fa-shield-alt"></i> Privacy</span> All calculations done locally. No data sent.</li></ul>`,
+  'about': `<ul class="info-list">
+  <li><span class="info-title"><i class="fas fa-crown" style="color:var(--accent-gold);"></i> Ayadi Calculator Pro</span> Version 2.0 · Mobile-first Vastu tool.</li>
+  <li><span class="info-title"><i class="fas fa-calculator"></i> Core Logic</span> Ayadi Varga calculations based on plot area.</li>
+  <li><span class="info-title"><i class="fas fa-mobile-alt"></i> Mobile Optimized</span> Designed for Android & iOS with safe-area support.</li>
+  <li><span class="info-title"><i class="fas fa-shield-alt"></i> Privacy</span> All calculations done locally. No data sent.</li>
+  <li><span class="info-title"><i class="fas fa-file-alt"></i> Privacy Policy</span> <a href="https://YOUR_PUBLISHED_URL_HERE" target="_blank">Read our Privacy Policy</a></li>
+</ul>`,
   'converter': `<div class="conv-row"><label>${t('feet')}</label><input type="number" id="conv_ft" oninput="doConvert('ft')" placeholder="${t('enterFeet')}" step="any" inputmode="decimal"></div><div class="conv-row"><label>${t('meters')}</label><input type="number" id="conv_m" oninput="doConvert('m')" placeholder="${t('enterMeters')}" step="any" inputmode="decimal"></div><div style="font-size:0.7rem;color:var(--text-secondary);text-align:center;margin-top:4px;">${t('conversionNote')}</div>`,
   'best-size': `<div style="margin-bottom:12px;font-size:0.85rem;color:var(--text-secondary);">${t('bestSizeDesc')}</div><div class="bs-input-row"><input type="number" id="bs_area" placeholder="${t('placeholderArea')}" step="any" inputmode="decimal"><button onclick="findBestSize()"><i class="fas fa-search"></i> ${t('find')}</button></div><div id="bs_results"></div><div style="margin-top:8px;font-size:0.7rem;color:var(--text-secondary);text-align:center;"><i class="fas fa-info-circle"></i> ${t('aayaFormula')}</div>`
 };

@@ -1,14 +1,13 @@
 // Top-level build file where you can add configuration options common to all sub-projects/modules.
 
 buildscript {
-    ext.kotlin_version = '2.2.20'   // <-- Upgraded to match AdMob's Kotlin version
-
+    ext.kotlin_version = '2.2.20'   // upgraded to match AdMob's Kotlin version
     repositories {
         google()
         mavenCentral()
     }
     dependencies {
-        classpath 'com.android.tools.build:gradle:8.13.0'
+        classpath 'com.android.tools.build:gradle:8.9.2'  // upgraded to meet library requirements
         classpath 'com.google.gms:google-services:4.4.4'
         classpath "org.jetbrains.kotlin:kotlin-gradle-plugin:$kotlin_version"
     }
@@ -27,7 +26,6 @@ task clean(type: Delete) {
     delete rootProject.buildDir
 }
 
-// Force Java 21 for all modules, and Kotlin 2.2.20 for those that use Kotlin
 subprojects {
     afterEvaluate { project ->
         if (project.hasProperty("android")) {
